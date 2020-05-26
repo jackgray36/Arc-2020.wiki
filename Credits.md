@@ -1,9 +1,9 @@
 # Team
 
-Team Leader	Jackson Gray
-Product Owner	Bronwen Kaefer
-Team Members	Grant Kearns
-		James Boyd
+Team Leader    Jackson Gray
+Product Owner    Bronwen Kaefer
+Team Members    Grant Kearns
+                James Boyd
 
 # Music
 
